@@ -1,0 +1,5 @@
+/*
+In C++ LeetCode starter code, "&" after "vector<int>" (like vector<int>& nums) 
+means you're passing the vector by reference instead of by value.
+*/
+
