@@ -64,5 +64,6 @@ int main(){
     vector<int> nums = {1,2,-1,-2,3,4};
     cout<< maxSubarray(nums) <<endl;
     cout<< maxSubarrayKadane(nums) <<endl;
-    
+
+    return 0;
 }

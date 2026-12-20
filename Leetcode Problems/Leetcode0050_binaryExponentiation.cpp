@@ -53,4 +53,6 @@ int main(){
     double base = 3;
     int power = 4;
     cout << myPow(base, power) << endl;
+
+    return 0;
 }
