@@ -87,7 +87,13 @@ void nextPermutation(vector<int>& nums) {
     }
 
     //now we reverse the array after pivot index
-    reverse(nums.begin()+pivot+1,nums.end());
+    // reverse(nums.begin()+pivot+1,nums.end());
+    int i = pivot +1, j = n-1;
+    while(i<=j){
+        swap(nums[i], nums[j]);
+        i++;
+        j--;
+    }
 }
 
 int main(){
