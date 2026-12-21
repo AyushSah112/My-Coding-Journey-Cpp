@@ -27,7 +27,7 @@ iterations.
 
 Finally, we return the sorted vector.
 */
-vector<int> bubbleSort(vector<int>& arr){
+void bubbleSort(vector<int>& arr){
     int n = arr.size();
     for(int i = 0; i < n-1; i++){
         bool isSwap = false;
@@ -38,10 +38,9 @@ vector<int> bubbleSort(vector<int>& arr){
             }
         }
         if(!isSwap){
-            return {};
+            return ;
         }
     }
-    return arr;
 }
 
 /*
@@ -64,7 +63,7 @@ correct position, so the unsorted part keeps decreasing.
 
 Finally, we return the sorted vector.
 */
-vector<int> selectionSort(vector<int>& arr){
+void selectionSort(vector<int>& arr){
     int n = arr.size();
     for(int i = 0; i < n; i++){
         int smallestIdx = i;
@@ -75,7 +74,6 @@ vector<int> selectionSort(vector<int>& arr){
             swap(arr[i], arr[smallestIdx]);
         }
     }
-    return arr;
 }
 
 /*
@@ -103,7 +101,7 @@ by one element.
 
 Finally, we return the sorted vector.
 */
-vector<int> insertionSort(vector<int>& arr){
+void insertionSort(vector<int>& arr){
     int n = arr.size();
     for(int i = 0; i < n; i++){
         int current = arr[i];
@@ -114,7 +112,6 @@ vector<int> insertionSort(vector<int>& arr){
         }
         arr[prev+1] = current;
     }
-    return arr;
 }
 
 int main(){
@@ -138,7 +135,6 @@ int main(){
         cout << i << " ";
     }
     cout << endl;
-
 
     return 0;
 }
