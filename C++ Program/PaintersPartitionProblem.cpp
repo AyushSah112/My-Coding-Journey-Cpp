@@ -2,7 +2,7 @@
 Given are N boards of length of each given in the form of array
 and M painters, such that each painter takes 1 unit of time
 to pain 1 unit of board
-the task is to find the minimum time to pain board 
+the task is to find the minimum time to paint board 
 under the ocnstraint that any painter will only paint
 continous section of boards
 
@@ -11,7 +11,7 @@ example: arr = {40, 30, 10, 20}, n = 4, m = 2
 first we find the max and min portion of board we can assign to a painter
 min = 40 <max in arr>; 
 max = 100 <sum of all board length>;
-Range = 40,....,50,....60,........100
+Range = 40,....,50,....60,...70,....100
 
 if we have to use binary search here we need to create a logic
 which divides our search space into two parts left and right
