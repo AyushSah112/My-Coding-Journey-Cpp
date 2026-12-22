@@ -1,4 +1,4 @@
-// funton that print nth fibonacci
+// function that print nth fibonacci
 
 #include <iostream>
 using namespace std;

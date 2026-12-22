@@ -1,4 +1,4 @@
-//how to fnd a number is a poweer of 2 wiithout using loops
+//how to find a number is a power of 2 wiithout using loops
 
 #include <iostream>
 using namespace std;
