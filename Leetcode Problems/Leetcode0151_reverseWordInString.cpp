@@ -15,6 +15,21 @@ Do not include any extra spaces.
 
 using namespace std;
 
+/*
+a = "this pen is red"
+first we reverse the whole string but it will also reverse the words
+a = "der si nep siht"
+now we need to reverse the words by storing the reversed word in another variable
+we will reverse the words one by one by stoping when we come across ' ' <whitespace>
+to remove the in-between extra we create a checker which only work when word length 
+is greater than zero
+a = " red is pen this"
+create a ans string to store the reversed word with adding single spcaes betwween word
+but it also add space at the beginning too
+so we return from index 1 to n1 using *.substr(startingIndex) function
+a = "red is pen this"
+*/
+
 string reverseWords(string s) {
     string ans = "";
     int n = s.length();
