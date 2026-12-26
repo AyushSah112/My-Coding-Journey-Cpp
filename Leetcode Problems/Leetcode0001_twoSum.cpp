@@ -9,6 +9,7 @@ You can return the answer in any order.
 
 #include <iostream>
 #include <vector>
+#include <unordered_map>
 
 using namespace std;
 
@@ -60,6 +61,30 @@ vector<int> twoSumOptimised(vector<int> &nums, int target){
     }
 }
 
+/*
+by Hashing Approach
+we create a unordered map 
+assinging the frist element to variable first 
+and using target and first we get second
+if second is already preasent in map we return respective index
+or we update map with first and its index
+*/
+vector<int> twoSumHashing(vector<int>& nums, int target){
+    unordered_map<int, int> m;
+    vector<int> ans;
+
+    for(int i = 0; i < nums.size(); i++){
+        int first = nums[i];
+        int second = target - first;
+        if(m.find(second) != m.end()){
+            ans.push_back(m[second]);
+            ans.push_back(i);
+        }
+        m[first] = i;
+    }
+    return ans;
+}
+
 int main(){
     vector <int> nums = {1,2,3,4};
     int target = 7;
@@ -69,6 +94,9 @@ int main(){
     cout << ans[0] << " , " << ans[1] << endl;
 
     ans = twoSumOptimised(nums, target);
+    cout << ans[0] << " , " << ans[1] << endl;
+    
+    ans = twoSumHashing(nums, target);
     cout << ans[0] << " , " << ans[1] << endl;
 
     return 0;
