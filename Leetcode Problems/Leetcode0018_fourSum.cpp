@@ -47,6 +47,15 @@ vector<vector<int>> fourSum(vector<int>& nums, int target) {
 }
 
 int main(){
+    vector<int> nums = {1,2,3,4,5,6,7,8,9};
+    int target = 10;
+    vector<vector<int>> ans = fourSum(nums, target);
+    for(vector<int> val : ans){
+        for(int element : val){
+            cout << element << " ";
+        }
+        cout << endl;
+    }
 
     return 0;
 }
