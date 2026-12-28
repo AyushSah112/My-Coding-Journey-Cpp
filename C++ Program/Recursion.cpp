@@ -1,4 +1,5 @@
 #include <iostream>
+#include <vector>
 
 using namespace std;
 
@@ -71,7 +72,25 @@ int binarySearch(int arr[], int target, int st, int end){
     }
 } // TC = O(logn), SC = O(logn)
 
+// print all subsets
+void printSubsets(vector<int>& arr, vector<int> ans, int i){
+    if(i == arr.size()){
+        for(int val: arr){
+            cout << val << " ";
+        }
+        cout << endl;
+        return;
+    }
+    // include
+    ans.push_back(arr[i]);
+    printSubsets(arr, ans, i+1);
 
+    // backtracking
+    ans.pop_back();
+
+    // exclude
+    printSubsets(arr, ans, i+1);
+} // TC = O(n * 2^n), SC = O(n)
 
 int main(){
 
